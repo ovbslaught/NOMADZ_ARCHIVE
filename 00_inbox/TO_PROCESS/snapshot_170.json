@@ -1,0 +1,13 @@
+{
+  "block_height": 170,
+  "timestamp_utc": "2026-03-10T05:11:50Z",
+  "instance_id": "OMEGA-CORE-01",
+  "operation": "NULLCLAW_VACUUM_DEPLOYED",
+  "payload": {
+    "monitored_drives": ["C", "D"],
+    "cloud_target": "gdrive",
+    "ram_cleanup": "active",
+    "coherence": 1.0
+  },
+  "prev_hash": "BLOCK_169_HASH"
+}
